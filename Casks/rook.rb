@@ -21,6 +21,9 @@ cask "rook" do
 
   zap trash: [
     "~/.config/rook",
+    "~/Library/Application Support/com.ubitquo.tally/rook.json",
+    "~/Library/Caches/com.ubitquo.rook",
+    "~/Library/HTTPStorages/com.ubitquo.rook",
     "~/Library/Logs/Rook",
     "~/Library/Preferences/com.ubitquo.rook.plist",
   ]
