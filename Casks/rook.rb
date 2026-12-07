@@ -1,6 +1,6 @@
 cask "rook" do
-  version "0.20.1"
-  sha256 "a3d39b07d1ad960d060d72f753d1d683cf6b9b097a652281e2583ca5780d9242"
+  version "0.20.2"
+  sha256 "fd70b0e954bd471eaff04f2318308b08938bfda110da02e92ec1f122ee5bf818"
 
   url "https://github.com/ubitquo/rook-releases/releases/download/v#{version}/Rook-#{version}.dmg"
   name "Rook"
